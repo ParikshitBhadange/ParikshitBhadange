@@ -7,7 +7,7 @@ Node.js • React • Express • MongoDB • Java • JavaScript
 
 ## 🚀 Projects
 - **Janvani** — Civic issue reporting platform | [Live Demo](https://hackgenx.onrender.com)
-- **SmartAgri** — Agricultural inventory & demand forecasting | [Live Demo](https://agri-insights-hub.onrender.com)
+- **Krishi-Mitra** — Agricultural inventory & demand forecasting | [Live Demo](https://krishi-mitra-beryl.vercel.app/)
 - **SmartCare** — Hospital medicine management system
 
 ## 📊 DSA
