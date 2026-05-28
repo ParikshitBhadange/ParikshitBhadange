@@ -6,7 +6,7 @@ Full Stack Developer | CSE Student | Building Real-World Products
 Node.js • React • Express • MongoDB • Java • JavaScript
 
 ## 🚀 Projects
-- **Janvani** — Civic issue reporting platform | [Live Demo](https://hackgenx.onrender.com)
+- **Janvani** — Civic issue reporting platform | [Live Demo](https://janvani-voice-of-people.vercel.app/)
 - **Krishi-Mitra** — Agricultural inventory & demand forecasting | [Live Demo](https://krishi-mitra-beryl.vercel.app/)
 - **SmartCare** — Hospital medicine management system
 
