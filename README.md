@@ -3,7 +3,7 @@
 Full Stack Developer | CSE Student | Building Real-World Products
 
 ## 🛠️ Tech Stack
-Node.js • React • Express • MongoDB • Java • JavaScript
+Node.js • React • Express • MongoDB • MySQL • Java • JavaScript 
 
 ## 🚀 Projects
 - **Janvani** — Civic issue reporting platform | [Live Demo](https://janvani-voice-of-people.vercel.app/)
